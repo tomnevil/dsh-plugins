@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "title": { "en": "tomnevil DSH plugins", "zh": "tomnevil 的 DSH 插件" },
+  "description": {
+    "en": "Self-hosted DSH plugins: Tencent Cloud Lighthouse management and local GPU/RPC cluster tools.",
+    "zh": "自托管的 DSH 插件：腾讯云轻量服务器管理与本机 GPU/RPC 集群工具。"
+  },
+  "plugins": [
+    {
+      "name": "@local/tencent-lighthouse",
+      "title": { "en": "Tencent Lighthouse", "zh": "腾讯云轻量服务器" },
+      "description": {
+        "en": "Manage Tencent Cloud Lighthouse from DSH settings: sign in, list instances, health checks, and run commands over SSH. Credentials stay on this machine and are never synced.",
+        "zh": "在 DSH 设置页管理腾讯云轻量服务器：登录、实例列表、健康检查、SSH 执行命令。凭证只存本机，从不同步。"
+      },
+      "icon": "tencent-lighthouse/icon.svg",
+      "author": "tomnevil",
+      "homepage": "https://github.com/tomnevil/dsh-plugins",
+      "repository": {
+        "url": "https://github.com/tomnevil/dsh-plugins",
+        "directory": "tencent-lighthouse"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797954136,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tomnevil/dsh-plugins",
+            "commit": "6f36fc8514b21f0bd291dc764d8bab5c66508dd9",
+            "path": "tencent-lighthouse"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/ops-cluster",
+      "title": { "en": "Ops Cluster", "zh": "集群运维" },
+      "description": {
+        "en": "Connect a local GPU/RPC cluster to DSH with five tools: cluster_health, cluster_models, cluster_call, cluster_nodes, and cluster_exec (confirm required).",
+        "zh": "把本机 GPU/RPC 集群接入 DSH，提供五个工具：cluster_health、cluster_models、cluster_call、cluster_nodes、cluster_exec（执行命令需确认）。"
+      },
+      "icon": "ops-cluster/icon.svg",
+      "author": "tomnevil",
+      "homepage": "https://github.com/tomnevil/dsh-plugins",
+      "repository": {
+        "url": "https://github.com/tomnevil/dsh-plugins",
+        "directory": "ops-cluster"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797954136,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tomnevil/dsh-plugins",
+            "commit": "6f36fc8514b21f0bd291dc764d8bab5c66508dd9",
+            "path": "ops-cluster"
+          }
+        }
+      ]
+    }
+  ]
+}
