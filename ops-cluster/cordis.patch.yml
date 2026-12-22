@@ -1,0 +1,5 @@
+- insert:
+    - id: ops-cluster
+      name: '@local/ops-cluster'
+      inject:
+        - tools

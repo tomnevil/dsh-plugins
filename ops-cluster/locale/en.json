@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cluster Ops",
+    "description": "Connect to a self-hosted GPU/RPC cluster: check gateway health, list models, test LLM calls, and inspect node VRAM/processes/uptime over SSH. Write operations require explicit confirmation and dangerous commands are rejected.",
+    "detail": "docs/DETAIL.md"
+  }
+}

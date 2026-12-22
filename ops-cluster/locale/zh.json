@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "集群运维",
+    "description": "连接自建 GPU/RPC 集群，检查网关健康、列出模型、测试 LLM 调用，并通过 SSH 巡检节点显存/进程/运行时间。写操作需显式确认，危险命令被拒绝。",
+    "detail": "docs/DETAIL.md"
+  }
+}

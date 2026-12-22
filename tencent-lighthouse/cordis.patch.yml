@@ -1,0 +1,8 @@
+- insert:
+    - id: tencent-lighthouse
+      name: '@local/tencent-lighthouse'
+      inject:
+        - authorization
+        - credentials
+        - tools
+        - schedule

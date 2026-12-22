@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tencent Lighthouse",
+    "description": "Connect to Tencent Cloud Lighthouse servers to run commands, check health, reboot safely, manage instances, view logs, and support scheduled self-healing.",
+    "detail": "docs/DETAIL.md"
+  }
+}
